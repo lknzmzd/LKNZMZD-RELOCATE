@@ -1,0 +1,3 @@
+# Product scope
+
+First audience: people planning a move to Germany. Checklist by purpose, manual dates and official resources. Completion is organizational progress, never a measure of immigration eligibility. A citizenship-specific route engine requires verified, reviewed rules with applicability dates, exceptions, and authoritative sources. No document uploads in this prototype. Do not publish personal relocation information in this public repository. Proposed commercial hypothesis: €9.99 relocation package; validate demand and willingness to pay first. Proposed hosting: relocate.lknzmzd.com, separate origin from other products. No deployment yet.
